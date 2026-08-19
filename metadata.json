@@ -1,0 +1,6 @@
+{
+  "name": "Nino (by Vision Bots)",
+  "description": "Responsive Multi-Platform App & Web Builder with AI Prompt Engine, 3D/4K preview, publishing, marketplace, and Caly voice assistant.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
